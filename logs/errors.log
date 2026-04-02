@@ -1,0 +1,47 @@
+
+{"time":"2026-04-02T18:30:01+05:30","message":"Database connection failed","context":{"host":"127.0.0.1","port":"5432","database":"admin"},"exception":{"type":"PDOException","message":"SQLSTATE[08006] [7] connection to server at \"127.0.0.1\", port 5432 failed: Operation not permitted\n\tIs the server running on that host and accepting TCP/IP connections?","file":"/Applications/XAMPP/xamppfiles/htdocs/elms/includes/app.php","line":305}}
+{"time":"2026-04-02T18:30:01+05:30","message":"Database connection failed","context":{"host":"127.0.0.1","port":"5432","database":"admin"},"exception":{"type":"PDOException","message":"SQLSTATE[08006] [7] connection to server at \"127.0.0.1\", port 5432 failed: Operation not permitted\n\tIs the server running on that host and accepting TCP/IP connections?","file":"/Applications/XAMPP/xamppfiles/htdocs/elms/includes/app.php","line":305}}
+[02-Apr-2026 18:30:31 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "username" does not exist
+LINE 1: SELECT id, UserName, Password FROM admin ORDER BY id LIMIT 1
+                   ^
+HINT:  Perhaps you meant to reference the column "admin.UserName". in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, User...')
+#1 {main}
+  thrown in Command line code on line 1
+[02-Apr-2026 18:30:32 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "empid" does not exist
+LINE 1: SELECT id, EmpId, EmailId, Password FROM tblemployees ORDER ...
+                   ^
+HINT:  Perhaps you meant to reference the column "tblemployees.EmpId". in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, EmpI...')
+#1 {main}
+  thrown in Command line code on line 1
+[02-Apr-2026 18:31:12 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "empid" does not exist
+LINE 1: SELECT id, EmpId, EmailId, Password FROM tblemployees ORDER ...
+                   ^
+HINT:  Perhaps you meant to reference the column "tblemployees.EmpId". in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, EmpI...')
+#1 {main}
+  thrown in Command line code on line 1
+[02-Apr-2026 18:31:14 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "username" does not exist
+LINE 1: SELECT id, UserName, Password FROM admin ORDER BY id LIMIT 1
+                   ^
+HINT:  Perhaps you meant to reference the column "admin.UserName". in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, User...')
+#1 {main}
+  thrown in Command line code on line 1
+[02-Apr-2026 18:31:22 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "empid" does not exist
+LINE 1: SELECT id, EmpId, EmailId, Password FROM tblemployees ORDER ...
+                   ^
+HINT:  Perhaps you meant to reference the column "tblemployees.EmpId". in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, EmpI...')
+#1 {main}
+  thrown in Command line code on line 1
+[02-Apr-2026 18:32:48 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in Command line code:1
+Stack trace:
+#0 {main}
+  thrown in Command line code on line 1
